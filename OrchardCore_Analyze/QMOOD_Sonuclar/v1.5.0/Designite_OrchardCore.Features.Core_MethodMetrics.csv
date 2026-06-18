@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,FeatureService,4,1,2
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,GetAvailableFeatures,3,1,0
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,GetAvailableFeature,7,2,1
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,GetAvailableFeatures,7,2,1
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,GetModuleFeaturesAsync,20,2,0
+OrchardCore.Features.Core,OrchardCore.Features.Services,FeatureService,EnableOrDisableFeaturesAsync,25,4,4

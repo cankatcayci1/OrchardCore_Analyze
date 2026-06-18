@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,BlobOptionsSetup,BlobOptionsSetup,6,1,4
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,BlobOptionsSetup,ConfigureAsync,5,1,1
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,BlobOptionsSetup,ConfigureContainerNameAsync,34,2,1
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,BlobOptionsSetup,ConfigureBlobNameAsync,23,2,1
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,Startup,Startup,4,1,2
+OrchardCore.DataProtection.Azure,OrchardCore.DataProtection.Azure,Startup,ConfigureServices,21,2,1

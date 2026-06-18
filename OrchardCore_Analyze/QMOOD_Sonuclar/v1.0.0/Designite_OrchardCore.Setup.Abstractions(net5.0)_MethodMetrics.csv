@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Setup.Abstractions(net5.0),OrchardCore.Setup.Events,ISetupEventHandler,Setup,0,1,2
+OrchardCore.Setup.Abstractions(net5.0),OrchardCore.Setup.Services,ISetupService,GetSetupRecipesAsync,0,1,0
+OrchardCore.Setup.Abstractions(net5.0),OrchardCore.Setup.Services,ISetupService,SetupAsync,0,1,1
+OrchardCore.Setup.Abstractions(net5.0),OrchardCore.Setup.Services,ISetupUserIdGenerator,GenerateUniqueId,0,1,0

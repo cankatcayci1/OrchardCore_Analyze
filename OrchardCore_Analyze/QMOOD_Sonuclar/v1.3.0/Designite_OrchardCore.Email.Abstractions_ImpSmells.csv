@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.Email.Abstractions,OrchardCore.Email,SmtpSettings,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Email.Abstractions\SmtpSettings.cs,Validate,The length of the statement  "                        yield return new ValidationResult(S["The {0} field is required."' "Pickup directory location"]' new[] { nameof(PickupDirectoryLocation) }); " is 139.

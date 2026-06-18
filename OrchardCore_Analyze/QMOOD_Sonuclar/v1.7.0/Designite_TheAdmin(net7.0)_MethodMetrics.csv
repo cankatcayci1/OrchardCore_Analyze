@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheAdmin(net7.0),OrchardCore.Themes.TheAdmin,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,22,1,0
+TheAdmin(net7.0),OrchardCore.Themes.TheAdmin,ResourceManagementOptionsConfiguration,Configure,3,1,1
+TheAdmin(net7.0),OrchardCore.Themes.TheAdmin,Startup,Startup,3,1,1
+TheAdmin(net7.0),OrchardCore.Themes.TheAdmin,Startup,ConfigureServices,4,1,1

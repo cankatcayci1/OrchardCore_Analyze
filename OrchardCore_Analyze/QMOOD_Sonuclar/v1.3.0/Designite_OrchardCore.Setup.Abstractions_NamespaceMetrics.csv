@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Events,OrchardCore.Settings.Services.SetupEventHandler' OrchardCore.Settings.Startup' OrchardCore.Users.Services.SetupEventHandler' OrchardCore.Users.Startup' OrchardCore.Setup.Services.SetupService,
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Services,OrchardCore.Setup.Controllers.SetupController' OrchardCore.Tenants.Controllers.ApiController' OrchardCore.Tenants.Workflows.Activities.SetupTenantTask' OrchardCore.Setup.ServiceCollectionExtensions' OrchardCore.AutoSetup.AutoSetupMiddleware,OrchardCore.Recipes.Models.RecipeDescriptor' OrchardCore.Environment.Shell.ShellSettings

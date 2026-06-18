@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Parameter List,OrchardCore.BackgroundTasks(net5.0),OrchardCore.BackgroundTasks.Controllers,BackgroundTaskController,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.BackgroundTasks\Controllers\BackgroundTaskController.cs,BackgroundTaskController,The method has 7 parameters. Parameters: shellSettings' authorizationService' backgroundTasks' backgroundTaskManager' shapeFactory' siteService' stringLocalizer

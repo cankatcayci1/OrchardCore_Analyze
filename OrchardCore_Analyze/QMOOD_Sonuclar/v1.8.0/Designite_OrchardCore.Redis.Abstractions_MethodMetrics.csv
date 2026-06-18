@@ -1,0 +1,3 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Redis.Abstractions,OrchardCore.Redis,IRedisDatabaseFactory,CreateAsync,0,1,1
+OrchardCore.Redis.Abstractions,OrchardCore.Redis,IRedisService,ConnectAsync,0,1,0

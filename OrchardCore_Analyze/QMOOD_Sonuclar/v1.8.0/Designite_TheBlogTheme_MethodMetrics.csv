@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheBlogTheme,OrchardCore.Themes.TheBlogTheme,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,21,1,0
+TheBlogTheme,OrchardCore.Themes.TheBlogTheme,ResourceManagementOptionsConfiguration,Configure,3,1,1
+TheBlogTheme,OrchardCore.Themes.TheBlogTheme,Startup,ConfigureServices,3,1,1

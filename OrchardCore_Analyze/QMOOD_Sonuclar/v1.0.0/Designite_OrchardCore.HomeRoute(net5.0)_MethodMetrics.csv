@@ -1,0 +1,8 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute.Routing,HomeRouteTransformer,HomeRouteTransformer,3,1,1
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute.Routing,HomeRouteTransformer,TransformAsync,11,2,2
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute.Routing,HomeRouteValuesAddressScheme,HomeRouteValuesAddressScheme,3,1,1
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute.Routing,HomeRouteValuesAddressScheme,FindEndpoints,31,6,1
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute.Routing,HomeRouteValuesAddressScheme,Match,14,4,2
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute,Startup,ConfigureServices,4,1,1
+OrchardCore.HomeRoute(net5.0),OrchardCore.HomeRoute,Startup,Configure,3,1,3

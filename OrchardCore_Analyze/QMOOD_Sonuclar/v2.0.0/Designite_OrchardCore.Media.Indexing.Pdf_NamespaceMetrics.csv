@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Media.Indexing.Pdf,OrchardCore.Media.Indexing,OrchardCore.Media.Indexing.Pdf.Startup,
+OrchardCore.Media.Indexing.Pdf,OrchardCore.Media.Indexing.Pdf,,OrchardCore.Modules.StartupBase' OrchardCore.Media.Indexing.PdfMediaFileTextProvider

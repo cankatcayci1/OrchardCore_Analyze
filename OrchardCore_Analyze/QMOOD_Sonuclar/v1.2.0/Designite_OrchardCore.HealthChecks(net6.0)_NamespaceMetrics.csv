@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.HealthChecks(net6.0),OrchardCore.HealthChecks,,OrchardCore.Modules.StartupBase' OrchardCore.Environment.Shell.Configuration.IShellConfiguration

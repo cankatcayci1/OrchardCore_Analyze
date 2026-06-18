@@ -1,0 +1,11 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ServiceCollectionExtensions,AddShortcode,0,1,2
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ServiceCollectionExtensions,AddShortcode,5,1,3
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ServiceCollectionExtensions,AddShortcode,0,1,3
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ServiceCollectionExtensions,AddShortcode,4,1,4
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ShortcodeOptions,AddShortcode,6,1,2
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes,ShortcodeOptions,AddShortcodeDelegate,7,1,3
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes.Services,IShortcodeContextProvider,Contextualize,0,1,1
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes.Services,IShortcodeDescriptorManager,GetShortcodeDescriptors,0,1,0
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes.Services,IShortcodeDescriptorProvider,DiscoverAsync,0,1,0
+OrchardCore.Shortcodes.Abstractions,OrchardCore.Shortcodes.Services,IShortcodeService,ProcessAsync,0,1,2

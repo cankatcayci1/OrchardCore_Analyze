@@ -1,0 +1,3 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Application.Cms.Core.Targets(net5.0),Microsoft.Extensions.DependencyInjection,ServiceExtensions,AddOrchardCms,33,2,1
+OrchardCore.Application.Cms.Core.Targets(net5.0),Microsoft.Extensions.DependencyInjection,ServiceExtensions,AddOrchardCms,5,1,2

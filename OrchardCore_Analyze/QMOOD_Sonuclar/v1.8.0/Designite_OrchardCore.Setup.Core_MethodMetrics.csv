@@ -1,0 +1,8 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Setup.Core,OrchardCore.Setup,ServiceCollectionExtensions,AddSetup,5,1,1
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupService,SetupService,12,1,10
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupService,GetSetupRecipesAsync,8,2,0
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupService,SetupAsync,19,2,1
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupService,SetupInternalAsync,116,11,1
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupUserIdGenerator,SetupUserIdGenerator,3,1,1
+OrchardCore.Setup.Core,OrchardCore.Setup.Services,SetupUserIdGenerator,GenerateUniqueId,3,1,0

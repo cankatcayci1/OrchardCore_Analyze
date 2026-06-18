@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Email.Core(net6.0),OrchardCore.Email.Services,OrchardCore.Email.Startup' OrchardCore.Tests.Email.EmailTests' OrchardCore.Tests.Modules.OrchardCore.Email.Workflows.EmailTaskTests,OrchardCore.Email.ISmtpService' OrchardCore.Email.MailMessage' OrchardCore.Email.SmtpDeliveryMethod' OrchardCore.Email.SmtpEncryptionMethod' OrchardCore.Email.SmtpResult' OrchardCore.Email.SmtpSettings

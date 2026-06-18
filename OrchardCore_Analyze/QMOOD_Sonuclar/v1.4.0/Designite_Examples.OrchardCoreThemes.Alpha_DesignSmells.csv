@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Unnecessary Abstraction,Examples.OrchardCoreThemes.Alpha,Examples.OrchardCoreThemes.Alpha,Root,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\test\OrchardCore.Tests.Themes\Examples.OrchardCoreThemes.Alpha\Root.cs,The tool detected the smell in this class because the class contains only a few data members without any method implementation' that indicates that the abstraction might not be required. Following fields and properties are declared in this class: 

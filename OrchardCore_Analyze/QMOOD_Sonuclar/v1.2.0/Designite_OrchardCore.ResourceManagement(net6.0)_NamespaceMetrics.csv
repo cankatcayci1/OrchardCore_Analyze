@@ -1,0 +1,5 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.ResourceManagement(net6.0),default,,OrchardCore.ResourceManagement.ResourceManagementOptions' OrchardCore.IOrchardHelper
+OrchardCore.ResourceManagement(net6.0),OrchardCore.ResourceManagement,Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions' OrchardCore.Tests.ResourceManagement.ResourceManagerTests' OrchardCore.Benchmark.ResourceManagerBenchmark,
+OrchardCore.ResourceManagement(net6.0),Microsoft.Extensions.DependencyInjection,,OrchardCore.ResourceManagement.ResourceManager' OrchardCore.ResourceManagement.IResourceManager
+OrchardCore.ResourceManagement(net6.0),OrchardCore.ResourceManagement.TagHelpers,Microsoft.Extensions.DependencyInjection.ServiceExtensions,OrchardCore.ResourceManagement.IResourceManager' OrchardCore.ResourceManagement.LinkEntry' OrchardCore.ResourceManagement.MetaEntry' OrchardCore.ResourceManagement.RequireSettings' OrchardCore.ResourceManagement.ResourceLocation

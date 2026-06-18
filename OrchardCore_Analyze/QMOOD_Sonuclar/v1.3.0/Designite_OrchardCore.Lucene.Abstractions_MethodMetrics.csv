@@ -1,0 +1,6 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Lucene.Abstractions,OrchardCore.Lucene,ILuceneAnalyzer,CreateAnalyzer,0,1,0
+OrchardCore.Lucene.Abstractions,OrchardCore.Lucene,ILuceneQueryProvider,CreateQuery,0,1,4
+OrchardCore.Lucene.Abstractions,OrchardCore.Lucene,ILuceneQueryService,SearchAsync,0,1,2
+OrchardCore.Lucene.Abstractions,OrchardCore.Lucene,ILuceneQueryService,CreateQueryFragment,0,1,2
+OrchardCore.Lucene.Abstractions,OrchardCore.Lucene,LuceneQueryContext,LuceneQueryContext,5,1,3

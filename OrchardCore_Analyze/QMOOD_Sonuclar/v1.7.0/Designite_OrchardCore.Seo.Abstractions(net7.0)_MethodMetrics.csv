@@ -1,0 +1,2 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Seo.Abstractions(net7.0),OrchardCore.Seo,IRobotsProvider,GetContentAsync,0,1,0

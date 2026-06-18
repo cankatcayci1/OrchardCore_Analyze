@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,ExecuteCreateMethodAsync,16,3,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,ExecuteUpdateMethodsAsync,16,3,2
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,GetCreateMethod,8,2,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,GetCreateAsyncMethod,8,2,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,GetUpdateMethods,8,1,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,DataMigrationExtensions,GetUpdateMethod,14,3,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,MigrationServiceCollectionExtensions,AddDataMigration,3,1,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data,DefaultTableNameConvention,DefaultTableNameConvention,0,1,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data,DefaultTableNameConvention,GetIndexTable,7,2,2
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data,DefaultTableNameConvention,GetDocumentTable,7,2,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data,IndexServiceCollectionExtensions,AddIndexProvider,3,1,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data,IndexServiceCollectionExtensions,AddScopedIndexProvider,3,1,1
+OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.YesSql,ITableNameConventionFactory,Create,0,1,1

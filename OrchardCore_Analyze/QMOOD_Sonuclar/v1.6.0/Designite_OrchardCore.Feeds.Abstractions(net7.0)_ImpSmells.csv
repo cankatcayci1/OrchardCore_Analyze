@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Parameter List,OrchardCore.Feeds.Abstractions(net7.0),OrchardCore.Feeds,FeedBuilderExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Feeds.Abstractions\Extensions\FeedBuilderExtensions.cs,AddProperty,The method has 5 parameters. Parameters: feedBuilder' context' feedItem' name' value

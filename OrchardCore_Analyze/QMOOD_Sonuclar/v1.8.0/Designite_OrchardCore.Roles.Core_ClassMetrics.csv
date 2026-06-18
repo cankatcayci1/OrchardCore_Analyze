@@ -1,0 +1,2 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+OrchardCore.Roles.Core,OrchardCore.Roles,CommonPermissions,3,1,0,2,1,15,1,0,0,0,1,1,OrchardCore.Security.Permissions.Permission,OrchardCore.Roles.Permissions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Roles.Core\CommonPermissions.cs

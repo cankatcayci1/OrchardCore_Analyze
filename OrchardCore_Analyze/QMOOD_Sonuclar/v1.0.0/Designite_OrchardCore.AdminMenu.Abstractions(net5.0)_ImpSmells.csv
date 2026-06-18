@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.AdminMenu.Abstractions(net5.0),OrchardCore.AdminMenu.Models,AdminMenu,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.AdminMenu.Abstractions\Models\AdminMenu.cs,RemoveMenuItem,The length of the statement  "            if (MenuItems.Contains(itemToRemove)) // todo: avoid this check by having a single TreeNode as a property of the content tree preset. " is 133.

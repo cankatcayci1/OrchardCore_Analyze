@@ -1,0 +1,2 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Markdown.Abstractions(net5.0),OrchardCore.Markdown.Services,IMarkdownService,ToHtml,0,1,1

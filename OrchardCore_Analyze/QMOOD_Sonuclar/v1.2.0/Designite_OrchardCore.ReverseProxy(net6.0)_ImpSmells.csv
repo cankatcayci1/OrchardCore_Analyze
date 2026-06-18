@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.ReverseProxy(net6.0),OrchardCore.ReverseProxy,DeploymentStartup,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.ReverseProxy\Startup.cs,ConfigureServices,The length of the statement  "            services.AddSiteSettingsPropertyDeploymentStep<ReverseProxySettings' DeploymentStartup>(S => S["Reverse Proxy settings"]' S => S["Exports the Reverse Proxy settings."]); " is 169.

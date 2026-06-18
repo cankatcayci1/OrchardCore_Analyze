@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Feeds(net5.0),OrchardCore.Feeds.Controllers,FeedController,FeedController,7,1,5
+OrchardCore.Feeds(net5.0),OrchardCore.Feeds.Controllers,FeedController,Index,43,4,1
+OrchardCore.Feeds(net5.0),OrchardCore.Scripting,Startup,ConfigureServices,3,1,1

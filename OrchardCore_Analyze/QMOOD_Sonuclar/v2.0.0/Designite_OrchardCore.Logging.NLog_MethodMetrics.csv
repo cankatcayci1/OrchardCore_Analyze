@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Logging.NLog,OrchardCore.Logging,HostBuilderExtensions,UseNLogHost,13,1,1
+OrchardCore.Logging.NLog,OrchardCore.Logging,TenantLayoutRenderer,DoAppend,6,1,2
+OrchardCore.Logging.NLog,OrchardCore.Logging,WebHostBuilderExtensions,UseNLogWeb,13,1,1
+OrchardCore.Logging.NLog,OrchardCore.Logging,AspNetExtensions,ConfigureNLog,12,1,2

@@ -1,0 +1,6 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Diagnostics(net5.0),OrchardCore.Diagnostics.Controllers,DiagnosticsController,Error,20,5,1
+OrchardCore.Diagnostics(net5.0),OrchardCore.Diagnostics,DiagnosticsStartupFilter,DiagnosticsStartupFilter,3,1,1
+OrchardCore.Diagnostics(net5.0),OrchardCore.Diagnostics,DiagnosticsStartupFilter,Configure,26,1,1
+OrchardCore.Diagnostics(net5.0),OrchardCore.Diagnostics,Startup,ConfigureServices,3,1,1
+OrchardCore.Diagnostics(net5.0),OrchardCore.Diagnostics,Startup,Configure,8,1,3

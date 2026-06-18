@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Events,ISetupEventHandler,SetupAsync,0,1,1
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Events,ISetupEventHandler,FailedAsync,0,1,1
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Events,ISetupEventHandler,SucceededAsync,0,1,0
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Services,ISetupService,GetSetupRecipesAsync,0,1,0
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Services,ISetupService,SetupAsync,0,1,1
+OrchardCore.Setup.Abstractions,OrchardCore.Setup.Services,ISetupUserIdGenerator,GenerateUniqueId,0,1,0

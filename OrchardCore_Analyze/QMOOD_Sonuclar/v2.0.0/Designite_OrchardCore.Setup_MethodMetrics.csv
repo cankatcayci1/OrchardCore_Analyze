@@ -1,0 +1,12 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,SetupController,11,1,9
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,Index,27,4,1
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,IndexPOST,84,13,1
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,CopyShellSettingsValues,21,4,1
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,ShouldProceedWithTokenAsync,11,3,1
+OrchardCore.Setup,OrchardCore.Setup.Controllers,SetupController,IsTokenValid,26,1,1
+OrchardCore.Setup,OrchardCore.Setup,Startup,Startup,5,1,1
+OrchardCore.Setup,OrchardCore.Setup,Startup,ConfigureServices,10,1,1
+OrchardCore.Setup,OrchardCore.Setup,Startup,Configure,23,3,3
+OrchardCore.Setup,OrchardCore.Localization,ModularPoFileLocationProvider,ModularPoFileLocationProvider,7,1,5
+OrchardCore.Setup,OrchardCore.Localization,ModularPoFileLocationProvider,GetLocations,30,4,1

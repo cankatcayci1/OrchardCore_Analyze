@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Application.Pages(net5.0),OrchardCore.Application.Pages,Program,Main,3,1,1
+OrchardCore.Application.Pages(net5.0),OrchardCore.Application.Pages,Program,CreateHostBuilder,0,1,1
+OrchardCore.Application.Pages(net5.0),OrchardCore.Application.Pages,Startup,ConfigureServices,3,1,1
+OrchardCore.Application.Pages(net5.0),OrchardCore.Application.Pages,Startup,Configure,8,2,2

@@ -1,0 +1,12 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,CreateIndexingTaskContentHandler,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,UpdatedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,CreatedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,PublishedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,RemovedAsync,7,2,1
+OrchardCore.Indexing,OrchardCore.Indexing,Migrations,Create,12,1,0
+OrchardCore.Indexing,OrchardCore.Indexing,Startup,ConfigureServices,5,1,1
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,IndexingTaskManager,12,2,6
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,CreateTaskAsync,30,5,2
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,FlushAsync,66,5,2
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,GetIndexingTasksAsync,26,2,2

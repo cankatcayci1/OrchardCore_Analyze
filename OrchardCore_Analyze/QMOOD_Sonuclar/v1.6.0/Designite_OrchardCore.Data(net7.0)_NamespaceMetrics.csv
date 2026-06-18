@@ -1,0 +1,4 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Data(net7.0),OrchardCore.Data.Documents,Microsoft.Extensions.DependencyInjection.OrchardCoreBuilderExtensions,OrchardCore.Environment.Shell.ShellOptions' OrchardCore.Environment.Shell.ShellSettings' OrchardCore.Environment.Shell.Scope.ShellScope
+OrchardCore.Data(net7.0),OrchardCore.Data.Migration,Microsoft.Extensions.DependencyInjection.OrchardCoreBuilderExtensions,OrchardCore.Modules.ModularTenantEvents' OrchardCore.Environment.Shell.ShellSettings' OrchardCore.Environment.Shell.Models.TenantState
+OrchardCore.Data(net7.0),OrchardCore.Data.Migration.Records,OrchardCore.Data.Migration.DataMigrationManager,

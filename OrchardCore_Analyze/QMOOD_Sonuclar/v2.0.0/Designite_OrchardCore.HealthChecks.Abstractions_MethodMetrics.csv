@@ -1,0 +1,2 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.HealthChecks.Abstractions,OrchardCore.HealthChecks.Services,IHealthChecksResponseWriter,WriteResponseAsync,0,1,2

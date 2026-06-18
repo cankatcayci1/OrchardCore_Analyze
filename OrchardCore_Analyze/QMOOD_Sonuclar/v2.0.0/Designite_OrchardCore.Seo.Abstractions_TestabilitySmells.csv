@@ -1,0 +1,3 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.Seo.Abstractions,OrchardCore.Seo,SeoConstants,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Seo.Abstractions\SeoConstants.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.
+Global State,OrchardCore.Seo.Abstractions,OrchardCore.Seo,SeoConstants,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Seo.Abstractions\SeoConstants.cs,The tool detected the smell in this class because the class declares global variables. The detected global variables are: ManageSeoSettings

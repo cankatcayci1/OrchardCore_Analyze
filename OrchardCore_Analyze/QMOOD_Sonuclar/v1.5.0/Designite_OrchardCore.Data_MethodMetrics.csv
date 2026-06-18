@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,FileDocumentStore,7,1,2
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,GetOrCreateMutableAsync,12,2,1
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,GetOrCreateImmutableAsync,9,2,1
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,UpdateAsync,9,1,3
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,CancelAsync,0,1,0
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,AfterCommitSuccess,0,1,1
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,AfterCommitFailure,0,1,1
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,CommitAsync,0,1,0
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,GetDocumentAsync,26,3,0
+OrchardCore.Data,OrchardCore.Data.Documents,FileDocumentStore,SaveDocumentAsync,23,2,1
+OrchardCore.Data,OrchardCore.Data.Migration,AutomaticDataMigrations,AutomaticDataMigrations,5,1,3
+OrchardCore.Data,OrchardCore.Data.Migration,AutomaticDataMigrations,ActivatingAsync,9,2,0
+OrchardCore.Data,OrchardCore.Data.Migration.Records,DataMigrationRecord,DataMigrationRecord,3,1,0

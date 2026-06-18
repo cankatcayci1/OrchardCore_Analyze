@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Media.Indexing.OpenXML,OrchardCore.Media.Indexing,PresentationDocumentMediaFileTextProvider,GetTextAsync,27,4,2
+OrchardCore.Media.Indexing.OpenXML,OrchardCore.Media.Indexing,PresentationDocumentMediaFileTextProvider,GetText,11,3,1
+OrchardCore.Media.Indexing.OpenXML,OrchardCore.Media.Indexing,WordDocumentMediaFileTextProvider,GetTextAsync,21,3,2
+OrchardCore.Media.Indexing.OpenXML,OrchardCore.Media.Indexing.OpenXML,Startup,ConfigureServices,4,1,1

@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Parameter List,OrchardCore.Search.Elasticsearch.Abstractions(net7.0),OrchardCore.Search.Elasticsearch,IElasticSearchQueryService,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Search.Elasticsearch.Abstractions\IElasticsearchQueryService.cs,ExecuteQueryAsync,The method has 5 parameters. Parameters: indexName' query' sort' start' end

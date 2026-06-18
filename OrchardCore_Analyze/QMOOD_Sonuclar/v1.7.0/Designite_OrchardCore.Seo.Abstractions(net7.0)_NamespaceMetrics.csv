@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Seo.Abstractions(net7.0),OrchardCore.Seo,OrchardCore.Seo.Services.RobotsMiddleware' OrchardCore.Seo.Services.SiteSettingsRobotsProvider' OrchardCore.Sitemaps.Services.SitemapsRobotsProvider' OrchardCore.Sitemaps.SeoStartup' OrchardCore.Seo.Drivers.RobotsSettingsDisplayDriver' OrchardCore.Sitemaps.Drivers.SitemapsRobotsSettingsDisplayDriver,OrchardCore.Security.Permissions.Permission

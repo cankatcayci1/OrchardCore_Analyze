@@ -1,0 +1,2 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+Examples.Modules.AssyAttrib.Charlie(net7.0),Examples.Modules.AssyAttrib.Charlie,Root,0,0,0,0,0,3,0,0,0,-1,0,1,,OrchardCore.Modules.Manifest.ModuleAttributeTests,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\test\OrchardCore.Tests.Modules\Examples.Modules.AssyAttrib.Charlie\Root.cs

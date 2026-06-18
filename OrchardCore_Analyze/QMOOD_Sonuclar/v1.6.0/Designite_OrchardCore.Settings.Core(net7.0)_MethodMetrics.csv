@@ -1,0 +1,10 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,ServiceCollectionExtensions,AddSiteSettingsPropertyDeploymentStep,10,1,3
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentSource<TModel>,SiteSettingsPropertyDeploymentSource,3,1,1
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentSource<TModel>,ProcessDeploymentStepAsync,21,3,2
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStep<TModel>,SiteSettingsPropertyDeploymentStep,3,1,0
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStepDriver<TModel>,SiteSettingsPropertyDeploymentStepDriver,4,1,2
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStepDriver<TModel>,Display,8,1,1
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStepDriver<TModel>,Edit,4,1,1
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStepDriver<TModel>,BuildViewModel,4,1,1
+OrchardCore.Settings.Core(net7.0),OrchardCore.Settings.Deployment,SiteSettingsPropertyDeploymentStepFactory<TModel>,Create,3,1,0

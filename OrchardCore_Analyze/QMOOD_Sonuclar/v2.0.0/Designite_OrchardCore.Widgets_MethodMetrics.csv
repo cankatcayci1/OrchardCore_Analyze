@@ -1,0 +1,17 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Widgets,OrchardCore.Widgets,ContentCardShapes,DiscoverAsync,109,1,1
+OrchardCore.Widgets,OrchardCore.Widgets,Migrations,Migrations,3,1,1
+OrchardCore.Widgets,OrchardCore.Widgets,Migrations,CreateAsync,7,1,0
+OrchardCore.Widgets,OrchardCore.Widgets,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,10,1,0
+OrchardCore.Widgets,OrchardCore.Widgets,ResourceManagementOptionsConfiguration,Configure,3,1,1
+OrchardCore.Widgets,OrchardCore.Widgets,Startup,ConfigureServices,12,1,1
+OrchardCore.Widgets,OrchardCore.Widgets.Controllers,AdminController,AdminController,6,1,4
+OrchardCore.Widgets,OrchardCore.Widgets.Controllers,AdminController,BuildEditor,46,2,10
+OrchardCore.Widgets,OrchardCore.Widgets.Drivers,WidgetsListPartDisplayDriver,WidgetsListPartDisplayDriver,5,1,3
+OrchardCore.Widgets,OrchardCore.Widgets.Drivers,WidgetsListPartDisplayDriver,DisplayAsync,25,5,2
+OrchardCore.Widgets,OrchardCore.Widgets.Drivers,WidgetsListPartDisplayDriver,Edit,11,1,2
+OrchardCore.Widgets,OrchardCore.Widgets.Drivers,WidgetsListPartDisplayDriver,UpdateAsync,37,5,2
+OrchardCore.Widgets,OrchardCore.Widgets.Services,WidgetStereotypesProvider,WidgetStereotypesProvider,3,1,1
+OrchardCore.Widgets,OrchardCore.Widgets.Services,WidgetStereotypesProvider,GetStereotypesAsync,0,1,0
+OrchardCore.Widgets,OrchardCore.Widgets.Settings,WidgetsListPartSettingsDisplayDriver,Edit,8,1,2
+OrchardCore.Widgets,OrchardCore.Widgets.Settings,WidgetsListPartSettingsDisplayDriver,UpdateAsync,6,1,2

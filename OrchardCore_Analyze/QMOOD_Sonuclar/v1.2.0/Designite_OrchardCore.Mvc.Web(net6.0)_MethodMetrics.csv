@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Program,Main,3,1,1
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Program,CreateHostBuilder,0,1,1
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Startup,ConfigureServices,7,1,1
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Startup,Configure,8,2,2

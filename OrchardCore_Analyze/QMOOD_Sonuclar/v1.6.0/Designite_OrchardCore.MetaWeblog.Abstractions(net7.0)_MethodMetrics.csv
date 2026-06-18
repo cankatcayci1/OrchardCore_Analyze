@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,IMetaWeblogDriver,SetCapabilities,0,1,1
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,IMetaWeblogDriver,BuildPost,0,1,3
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,IMetaWeblogDriver,EditPost,0,1,2
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,MetaWeblogDriver,BuildPost,2,1,3
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,MetaWeblogDriver,EditPost,2,1,2
+OrchardCore.MetaWeblog.Abstractions(net7.0),OrchardCore.MetaWeblog,MetaWeblogDriver,SetCapabilities,2,1,1

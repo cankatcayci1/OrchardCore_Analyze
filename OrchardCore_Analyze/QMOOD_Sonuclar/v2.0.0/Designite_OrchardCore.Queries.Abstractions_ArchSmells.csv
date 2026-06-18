@@ -1,0 +1,3 @@
+Smell,Project,Namespace,Description,Responsible classes,Participating classes
+Unstable Dependency,OrchardCore.Queries.Abstractions,OrchardCore.Queries,The tool detected the smell in this component because this component depends on other components that are less stable than itself. This component depends on following less stable component(s): OrchardCore.Entities,OrchardCore.Queries.Entity,OrchardCore.Queries.Entity
+Ambiguous Interface,OrchardCore.Queries.Abstractions,OrchardCore.Queries,The tool detected the smell in this component because the component provides only a single' general entry-point via the following class: ServiceCollectionExtensions,OrchardCore.Queries.ServiceCollectionExtensions,OrchardCore.Queries.ServiceCollectionExtensions

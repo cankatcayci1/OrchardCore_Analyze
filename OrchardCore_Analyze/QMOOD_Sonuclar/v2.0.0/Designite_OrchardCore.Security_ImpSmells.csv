@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.Security,Microsoft.Extensions.DependencyInjection,OrchardCoreBuilderExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.Security\Extensions\OrchardCoreBuilderExtensions.cs,ConfigureSecuritySettings,The length of the statement  "            var configurationSection = serviceProvider.GetRequiredService<IShellConfiguration>().GetSection("OrchardCore_Security"); " is 120.

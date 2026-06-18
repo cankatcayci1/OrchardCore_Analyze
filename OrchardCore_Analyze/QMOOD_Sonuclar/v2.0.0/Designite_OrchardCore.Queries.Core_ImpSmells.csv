@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Queries.Core\Services\DefaultQueryManager.cs,NewAsync,The length of the statement  "        await _queryHandlers.InvokeAsync((handler' context) => handler.InitializingAsync(context)' initializingContext' _logger); " is 121.

@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu,AdminMenuExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.AdminMenu.Abstractions\AdminMenuExtensions.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.

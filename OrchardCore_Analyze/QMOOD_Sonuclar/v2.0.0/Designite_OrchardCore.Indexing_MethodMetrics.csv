@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,CreateIndexingTaskContentHandler,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,UpdatedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,CreatedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,PublishedAsync,3,1,1
+OrchardCore.Indexing,OrchardCore.Indexing,CreateIndexingTaskContentHandler,RemovedAsync,7,2,1
+OrchardCore.Indexing,OrchardCore.Indexing,Migrations,CreateAsync,12,1,0
+OrchardCore.Indexing,OrchardCore.Indexing,Permissions,GetPermissionsAsync,0,1,0
+OrchardCore.Indexing,OrchardCore.Indexing,Permissions,GetDefaultStereotypes,0,1,0
+OrchardCore.Indexing,OrchardCore.Indexing,Startup,ConfigureServices,5,1,1
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,IndexingTaskManager,7,1,5
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,CreateTaskAsync,27,4,2
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,FlushAsync,57,4,2
+OrchardCore.Indexing,OrchardCore.Indexing.Services,IndexingTaskManager,GetIndexingTasksAsync,24,2,2

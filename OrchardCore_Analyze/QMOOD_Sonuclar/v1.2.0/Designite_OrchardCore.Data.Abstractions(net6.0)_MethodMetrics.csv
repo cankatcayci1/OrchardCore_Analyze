@@ -1,0 +1,17 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data,IDbConnectionAccessor,CreateConnection,0,1,0
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data,ServiceCollectionExtensions,TryAddDataProvider,16,4,7
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,DocumentStoreCommitException,DocumentStoreCommitException,2,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,DocumentStoreCommitException,DocumentStoreCommitException,2,1,2
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,GetOrCreateMutableAsync,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,GetOrCreateImmutableAsync,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,UpdateAsync,0,1,3
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,CancelAsync,0,1,0
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,AfterCommitSuccess,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,AfterCommitFailure,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Documents,IDocumentStore,CommitAsync,0,1,0
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Migration,IDataMigrationManager,GetFeaturesThatNeedUpdateAsync,0,1,0
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Migration,IDataMigrationManager,UpdateAllFeaturesAsync,0,1,0
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Migration,IDataMigrationManager,UpdateAsync,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Migration,IDataMigrationManager,UpdateAsync,0,1,1
+OrchardCore.Data.Abstractions(net6.0),OrchardCore.Data.Migration,IDataMigrationManager,Uninstall,0,1,1

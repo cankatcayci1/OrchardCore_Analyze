@@ -1,0 +1,5 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Abstractions.Tests(net7.0),OrchardCore.Modules.Manifest,OrchardCore.DisplayManagement.Manifest.ThemeAttributeTests,Examples.Features.AssyAttrib.Root' OrchardCore.DisplayManagement.Manifest.ThemeAttribute' Examples.Modules.AssyAttrib.Alpha.Root' Examples.Modules.AssyAttrib.Bravo.Root' Examples.Modules.AssyAttrib.Charlie.Root' Examples.OrchardCoreModules.Alpha.Root
+OrchardCore.Abstractions.Tests(net7.0),OrchardCore.DisplayManagement.Manifest,,OrchardCore.Modules.Manifest.ModuleAttribute' OrchardCore.Modules.Manifest.RenderKeyValuePair' OrchardCore.Modules.Manifest.ModuleAttributeTests<TAttribute>' Examples.Themes.AssyAttrib.Alpha.Root' Examples.Themes.AssyAttrib.Bravo.Root' Examples.Themes.AssyAttrib.Charlie.Root' Examples.OrchardCoreThemes.Alpha.Root
+OrchardCore.Abstractions.Tests(net7.0),OrchardCore.Modules,,
+OrchardCore.Abstractions.Tests(net7.0),default,,

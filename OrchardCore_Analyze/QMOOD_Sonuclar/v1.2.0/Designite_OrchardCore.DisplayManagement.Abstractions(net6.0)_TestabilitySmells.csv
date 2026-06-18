@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.DisplayManagement.Abstractions(net6.0),OrchardCore.Mvc.ModelBinding,ModelStateDictionaryExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.DisplayManagement.Abstractions\ModelBinding\ModelStateDictionaryExtensions.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.

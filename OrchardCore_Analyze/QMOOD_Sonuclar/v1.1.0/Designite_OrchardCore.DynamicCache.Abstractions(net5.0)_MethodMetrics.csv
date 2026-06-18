@@ -1,0 +1,6 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,IDynamicCache,GetAsync,0,1,1
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,IDynamicCache,RemoveAsync,0,1,1
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,IDynamicCache,SetAsync,0,1,3
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,IDynamicCacheService,GetCachedValueAsync,0,1,1
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,IDynamicCacheService,SetCachedValueAsync,0,1,2

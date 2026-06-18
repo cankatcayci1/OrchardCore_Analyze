@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.Roles.Core(net5.0),OrchardCore.Roles,CommonPermissions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Roles.Core\CommonPermissions.cs,The tool detected the smell in this class because the class declares global variables. The detected global variables are: ManageRoles' AssignRoles

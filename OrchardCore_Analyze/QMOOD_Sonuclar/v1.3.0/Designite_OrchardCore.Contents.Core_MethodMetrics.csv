@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Contents.Core,Microsoft.AspNetCore.Authorization,AuthorizationServiceExtensions,AuthorizeContentTypeDefinitionsAsync,15,3,5
+OrchardCore.Contents.Core,Microsoft.AspNetCore.Authorization,AuthorizationServiceExtensions,GetOwnerVariation,27,7,1
+OrchardCore.Contents.Core,OrchardCore.Contents,CommonPermissions,CommonPermissions,8,1,0
+OrchardCore.Contents.Core,OrchardCore.Contents.Security,ContentTypePermissionsHelper,ConvertToDynamicPermission,7,2,1
+OrchardCore.Contents.Core,OrchardCore.Contents.Security,ContentTypePermissionsHelper,CreateDynamicPermission,10,1,2
+OrchardCore.Contents.Core,OrchardCore.Contents.Security,ContentTypePermissionsHelper,CreateDynamicPermission,16,2,2
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,ContentItemFilterEngineModelBinder,ContentItemFilterEngineModelBinder,3,1,1
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,ContentItemFilterEngineModelBinder,BindModelAsync,19,3,1
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,ContentQueryContext,ContentQueryContext,3,1,2
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,IContentsAdminListFilter,FilterAsync,0,1,3
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,IContentsAdminListFilterProvider,Build,0,1,1
+OrchardCore.Contents.Core,OrchardCore.Contents.Services,IContentsAdminListQueryService,QueryAsync,0,1,2
+OrchardCore.Contents.Core,OrchardCore.Contents.ViewModels,ContentOptionsViewModel,ContentOptionsViewModel,5,1,0

@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.ResourceManagement.Core(net7.0),default,ResourceCdnHelperExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.ResourceManagement.Core\Razor\ResourceCdnHelperExtensions.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.

@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Parameter List,OrchardCore.Email.Abstractions,OrchardCore.Email,EmailServiceExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Email.Abstractions\Extensions\EmailServiceExtensions.cs,SendAsync,The method has 5 parameters. Parameters: emailService' to' subject' body' isHtmlBody

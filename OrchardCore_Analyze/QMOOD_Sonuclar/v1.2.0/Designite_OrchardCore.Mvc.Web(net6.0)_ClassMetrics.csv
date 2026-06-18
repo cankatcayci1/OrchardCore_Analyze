@@ -1,0 +1,3 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Program,0,2,0,0,2,13,2,0,0,-1,1,0,OrchardCore.Mvc.Web.Startup,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Mvc.Web\Program.cs
+OrchardCore.Mvc.Web(net6.0),OrchardCore.Mvc.Web,Startup,0,2,0,0,2,23,3,0,0,-1,0,1,,OrchardCore.Mvc.Web.Program,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Mvc.Web\Startup.cs

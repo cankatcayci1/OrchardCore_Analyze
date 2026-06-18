@@ -1,0 +1,4 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Features.Core,OrchardCore.Features.Models,OrchardCore.Features.Services.IModuleService' OrchardCore.Features.Services.ModuleService' OrchardCore.Features.ViewModels.FeaturesViewModel' OrchardCore.Features.Services.FeatureService,OrchardCore.Environment.Extensions.Features.IFeatureInfo
+OrchardCore.Features.Core,OrchardCore.Features.Services,OrchardCore.Features.Controllers.AdminController,OrchardCore.Environment.Extensions.IExtensionManager' OrchardCore.Environment.Extensions.Features.IFeatureInfo' OrchardCore.Environment.Shell.IShellFeaturesManager' OrchardCore.Features.Models.ModuleFeature' OrchardCore.Features.ViewModels.FeaturesBulkAction
+OrchardCore.Features.Core,OrchardCore.Features.ViewModels,OrchardCore.Features.Controllers.AdminController' OrchardCore.Features.Services.FeatureService,

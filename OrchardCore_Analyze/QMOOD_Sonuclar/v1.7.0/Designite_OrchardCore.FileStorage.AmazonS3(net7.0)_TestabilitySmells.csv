@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.FileStorage.AmazonS3(net7.0),OrchardCore.FileStorage.AmazonS3,AmazonWebServiceResponseExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.FileStorage.AmazonS3\AmazonWebServiceResponseExtensions.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.

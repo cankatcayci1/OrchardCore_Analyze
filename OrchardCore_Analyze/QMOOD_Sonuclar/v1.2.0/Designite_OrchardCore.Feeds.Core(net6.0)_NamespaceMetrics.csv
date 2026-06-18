@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Feeds.Core(net6.0),OrchardCore.Feeds.Rss,OrchardCore.Tests.Modules.Contents.Feeds.RssFeedTests' OrchardCore.Feeds.ServiceCollectionExtensions,OrchardCore.Feeds.IFeedBuilder' OrchardCore.Feeds.Models.FeedContext' OrchardCore.Feeds.Models.FeedItem' OrchardCore.Feeds.Models.FeedItem<TItem>' OrchardCore.Feeds.IFeedBuilderProvider' OrchardCore.Feeds.FeedBuilderMatch
+OrchardCore.Feeds.Core(net6.0),OrchardCore.Feeds,,OrchardCore.Feeds.Rss.RssFeedBuilderProvider

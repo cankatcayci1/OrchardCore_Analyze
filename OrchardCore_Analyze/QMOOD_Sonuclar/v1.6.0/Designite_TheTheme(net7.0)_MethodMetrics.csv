@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheTheme(net7.0),OrchardCore.TheTheme.Controllers,HomeController,Index,3,1,0
+TheTheme(net7.0),OrchardCore.Themes.TheTheme,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,7,1,0
+TheTheme(net7.0),OrchardCore.Themes.TheTheme,ResourceManagementOptionsConfiguration,Configure,3,1,1
+TheTheme(net7.0),OrchardCore.Themes.TheTheme,Startup,ConfigureServices,3,1,1

@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Identifier,OrchardCore.Users.Abstractions,OrchardCore.Users,UserOptions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Users.Abstractions\UserOptions.cs,,The length of the parameter _changePasswordConfirmationUrl is 30.

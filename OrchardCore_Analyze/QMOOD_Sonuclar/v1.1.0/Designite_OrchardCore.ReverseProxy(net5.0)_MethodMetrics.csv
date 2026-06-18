@@ -1,0 +1,15 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,AdminMenu,AdminMenu,3,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,AdminMenu,BuildNavigationAsync,17,2,2
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,Permissions,GetPermissionsAsync,3,1,0
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,Permissions,GetDefaultStereotypes,10,1,0
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,Startup,Configure,3,1,3
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,Startup,ConfigureServices,7,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy,DeploymentStartup,ConfigureServices,3,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Drivers,ReverseProxySettingsDisplayDriver,ReverseProxySettingsDisplayDriver,6,1,4
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Drivers,ReverseProxySettingsDisplayDriver,EditAsync,13,2,2
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Drivers,ReverseProxySettingsDisplayDriver,UpdateAsync,25,7,2
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Services,ForwardedHeadersOptionsConfiguration,ForwardedHeadersOptionsConfiguration,3,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Services,ForwardedHeadersOptionsConfiguration,Configure,7,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Services,ReverseProxyService,ReverseProxyService,3,1,1
+OrchardCore.ReverseProxy(net5.0),OrchardCore.ReverseProxy.Services,ReverseProxyService,GetSettingsAsync,4,1,0

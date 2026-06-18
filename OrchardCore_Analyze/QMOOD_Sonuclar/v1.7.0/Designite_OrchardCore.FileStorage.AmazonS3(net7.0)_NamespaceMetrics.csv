@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.FileStorage.AmazonS3(net7.0),OrchardCore.FileStorage.AmazonS3,OrchardCore.Media.AmazonS3.Startup' OrchardCore.Media.AmazonS3.AwsStorageOptionsExtension' OrchardCore.Media.AmazonS3.MediaS3BucketTenantEvents' OrchardCore.Media.AmazonS3.AwsStorageOptionsConfiguration' OrchardCore.Media.AmazonS3.AdminController,OrchardCore.FileStorage.IFileStoreEntry' OrchardCore.FileStorage.FileStoreException' OrchardCore.FileStorage.IFileStore' OrchardCore.Modules.IClock

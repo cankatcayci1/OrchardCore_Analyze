@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,AdminAttribute,OnResourceExecutionAsync,4,1,2
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,AdminAttribute,Apply,4,1,1
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,AdminAttribute,IsApplied,0,1,1
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,IAdminThemeService,GetAdminThemeAsync,0,1,0
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,IAdminThemeService,SetAdminThemeAsync,0,1,1
+OrchardCore.Admin.Abstractions(net7.0),OrchardCore.Admin,IAdminThemeService,GetAdminThemeNameAsync,0,1,0

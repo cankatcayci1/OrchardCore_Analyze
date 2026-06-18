@@ -1,0 +1,2 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+OrchardCore.ResponseCompression(net7.0),OrchardCore.ResponseCompression,Startup,0,2,1,0,2,12,2,0,2,-1,1,0,OrchardCore.Modules.StartupBase,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.ResponseCompression\Startup.cs

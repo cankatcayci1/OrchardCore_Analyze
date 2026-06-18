@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.DynamicCache.Abstractions(net5.0),OrchardCore.DynamicCache,OrchardCore.DynamicCache.Services.DefaultDynamicCache' OrchardCore.DynamicCache.Services.DefaultDynamicCacheService' OrchardCore.DynamicCache.EventHandlers.DynamicCacheShapeDisplayEvents' OrchardCore.DynamicCache.TagHelpers.DynamicCacheTagHelper' OrchardCore.DynamicCache.Liquid.CacheTag,OrchardCore.Environment.Cache.CacheContext' OrchardCore.Environment.Cache.ITagRemovedEventHandler

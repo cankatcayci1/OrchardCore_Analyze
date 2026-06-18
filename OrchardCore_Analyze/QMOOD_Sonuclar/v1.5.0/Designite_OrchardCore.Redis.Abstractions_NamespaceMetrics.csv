@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Redis.Abstractions,OrchardCore.Redis,OrchardCore.Redis.Services.RedisService' OrchardCore.Redis.Options.RedisKeyManagementOptionsSetup' OrchardCore.Redis.Services.RedisBus' OrchardCore.Redis.Services.RedisTagCache' OrchardCore.Redis.Services.RedisLock' OrchardCore.Redis.Options.RedisCacheOptionsSetup,OrchardCore.Modules.IModularTenantEvents

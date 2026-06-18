@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Mvc.HelloWorld(net5.0),HelloWorld.Controllers,HomeController,Index,3,1,0
+OrchardCore.Mvc.HelloWorld(net5.0),OrchardCore.Mvc.HelloWorld,Startup,Startup,3,1,1
+OrchardCore.Mvc.HelloWorld(net5.0),OrchardCore.Mvc.HelloWorld,Startup,Configure,13,2,3

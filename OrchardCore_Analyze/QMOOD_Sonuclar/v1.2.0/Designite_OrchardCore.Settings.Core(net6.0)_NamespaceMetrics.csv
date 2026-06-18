@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Settings.Core(net6.0),OrchardCore.Settings.Deployment,,OrchardCore.DisplayManagement.Handlers.IDisplayDriver' OrchardCore.Deployment.DeploymentStep' OrchardCore.Deployment.IDeploymentSource' OrchardCore.Deployment.IDeploymentStepFactory' OrchardCore.Deployment.DeploymentPlanResult' OrchardCore.Settings.ISiteService' OrchardCore.DisplayManagement.Handlers.DisplayDriver<TModel;TConcrete>' OrchardCore.DisplayManagement.Views.IDisplayResult' OrchardCore.Settings.ViewModels.SiteSettingsPropertyDeploymentStepViewModel
+OrchardCore.Settings.Core(net6.0),OrchardCore.Settings.ViewModels,OrchardCore.Settings.Deployment.SiteSettingsPropertyDeploymentStepDriver<TModel>,

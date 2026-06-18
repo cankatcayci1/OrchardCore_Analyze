@@ -1,0 +1,4 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Diagnostics,OrchardCore.Diagnostics.Controllers,,OrchardCore.Diagnostics.ViewModels.HttpErrorShapeViewModel
+OrchardCore.Diagnostics,OrchardCore.Diagnostics,,OrchardCore.Modules.StartupBase
+OrchardCore.Diagnostics,OrchardCore.Diagnostics.ViewModels,OrchardCore.Diagnostics.Controllers.DiagnosticsController,OrchardCore.DisplayManagement.Views.ShapeViewModel

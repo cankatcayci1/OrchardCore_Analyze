@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Logging.Serilog,OrchardCore.Logging,ApplicationBuilderExtensions,UseSerilogTenantNameLogging,3,1,1
+OrchardCore.Logging.Serilog,OrchardCore.Logging,SerilogTenantNameLoggingMiddleware,SerilogTenantNameLoggingMiddleware,3,1,1
+OrchardCore.Logging.Serilog,OrchardCore.Logging,SerilogTenantNameLoggingMiddleware,Invoke,7,1,1
+OrchardCore.Logging.Serilog,OrchardCore.Logging,WebHostBuilderExtensions,UseSerilogWeb,7,1,1

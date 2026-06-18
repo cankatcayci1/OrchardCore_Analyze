@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Description,Responsible classes,Participating classes
+Ambiguous Interface,OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,The tool detected the smell in this component because the component provides only a single' general entry-point via the following class: Query,OrchardCore.Queries.Query,OrchardCore.Queries.Query

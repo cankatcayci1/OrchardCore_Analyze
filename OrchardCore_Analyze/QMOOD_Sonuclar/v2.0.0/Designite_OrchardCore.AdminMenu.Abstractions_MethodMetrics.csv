@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu,AdminMenuExtensions,AddAdminNode,5,1,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu,AdminMenuExtensions,AddAdminNode,6,1,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu,AdminMenuExtensions,AddAdminNodeDerivedType,5,1,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminMenu,GetMenuItemById,12,3,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminMenu,RemoveMenuItem,14,4,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminMenu,InsertMenuItemAt,20,4,3
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminNode,GetMenuItemById,19,4,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminNode,RemoveMenuItem,20,4,1
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Models,AdminNode,InsertMenuItem,20,4,3
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Services,IAdminMenuPermissionService,GetPermissionsAsync,0,1,0
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Services,IAdminNodeNavigationBuilder,BuildNavigationAsync,0,1,3
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Services,IAdminNodeProviderFactory,Create,0,1,0
+OrchardCore.AdminMenu.Abstractions,OrchardCore.AdminMenu.Services,AdminNodeProviderFactory<TAdminNode>,Create,3,1,0

@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheAgencyTheme(net6.0),OrchardCore.Themes.TheAgencyTheme,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,21,1,0
+TheAgencyTheme(net6.0),OrchardCore.Themes.TheAgencyTheme,ResourceManagementOptionsConfiguration,Configure,3,1,1
+TheAgencyTheme(net6.0),OrchardCore.Themes.TheAgencyTheme,Startup,ConfigureServices,3,1,1

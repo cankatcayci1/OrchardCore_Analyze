@@ -1,0 +1,17 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Recipes,OrchardCore.Recipes,AdminMenu,AdminMenu,3,1,1
+OrchardCore.Recipes,OrchardCore.Recipes,AdminMenu,BuildAsync,13,1,1
+OrchardCore.Recipes,OrchardCore.Recipes,Startup,ConfigureServices,6,1,1
+OrchardCore.Recipes,OrchardCore.Recipes,RecipesCoreStartup,ConfigureServices,3,1,1
+OrchardCore.Recipes,OrchardCore.Recipes.Commands,RecipesCommands,RecipesCommands,3,1,2
+OrchardCore.Recipes,OrchardCore.Recipes.Commands,RecipesCommands,Harvest,21,3,0
+OrchardCore.Recipes,OrchardCore.Recipes.Controllers,AdminController,AdminController,13,1,11
+OrchardCore.Recipes,OrchardCore.Recipes.Controllers,AdminController,Index,20,2,0
+OrchardCore.Recipes,OrchardCore.Recipes.Controllers,AdminController,Execute,34,3,2
+OrchardCore.Recipes,OrchardCore.Recipes.Controllers,AdminController,GetRecipesAsync,8,1,1
+OrchardCore.Recipes,OrchardCore.Recipes.RecipeSteps,CommandStep,CommandStep,6,1,4
+OrchardCore.Recipes,OrchardCore.Recipes.RecipeSteps,CommandStep,ExecuteAsync,19,3,1
+OrchardCore.Recipes,OrchardCore.Recipes.RecipeSteps,RecipesStep,RecipesStep,4,1,2
+OrchardCore.Recipes,OrchardCore.Recipes.RecipeSteps,RecipesStep,ExecuteAsync,20,4,1
+OrchardCore.Recipes,OrchardCore.Recipes.Services,RecipeDeploymentTargetHandler,RecipeDeploymentTargetHandler,7,1,5
+OrchardCore.Recipes,OrchardCore.Recipes.Services,RecipeDeploymentTargetHandler,ImportFromFileAsync,13,1,1

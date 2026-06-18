@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.MiniProfiler,OrchardCore.MiniProfiler,Microsoft.Extensions.DependencyInjection.MiniProfilerOrchardCoreBuilderExtensions,OrchardCore.DisplayManagement.IShapeFactory' OrchardCore.DisplayManagement.Layout.ILayoutAccessor' OrchardCore.DisplayManagement.Shapes.Shape' OrchardCore.Admin.AdminAttribute' OrchardCore.DisplayManagement.Implementation.IShapeDisplayEvents' OrchardCore.DisplayManagement.Implementation.ShapeDisplayContext' OrchardCore.Modules.StartupBase
+OrchardCore.MiniProfiler,Microsoft.Extensions.DependencyInjection,,OrchardCore.MiniProfiler.MiniProfilerOptions

@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Annotations,SiteNameValidAttribute,SiteNameValidAttribute,2,1,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Annotations,SiteNameValidAttribute,IsValid,4,1,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Annotations,SiteNameValidAttribute,FormatErrorMessage,5,2,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Controllers,SetupController,SetupController,11,1,9
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Controllers,SetupController,Index,26,4,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Controllers,SetupController,IndexPOST,93,16,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Controllers,SetupController,CopyShellSettingsValues,25,5,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup.Controllers,SetupController,IsTokenValid,27,1,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup,Startup,Startup,5,1,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup,Startup,ConfigureServices,10,1,1
+OrchardCore.Setup(net6.0),OrchardCore.Setup,Startup,Configure,21,3,3
+OrchardCore.Setup(net6.0),OrchardCore.Localization,ModularPoFileLocationProvider,ModularPoFileLocationProvider,7,1,5
+OrchardCore.Setup(net6.0),OrchardCore.Localization,ModularPoFileLocationProvider,GetLocations,28,4,1

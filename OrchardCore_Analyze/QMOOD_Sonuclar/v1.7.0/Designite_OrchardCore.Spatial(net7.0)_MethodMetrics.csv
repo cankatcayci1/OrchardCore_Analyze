@@ -1,0 +1,13 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldDisplayDriver,GeoPointFieldDisplayDriver,3,1,1
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldDisplayDriver,Display,10,1,2
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldDisplayDriver,Edit,10,1,2
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldDisplayDriver,UpdateAsync,49,8,3
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldSettingsDriver,Edit,4,1,1
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Drivers,GeoPointFieldSettingsDriver,UpdateAsync,6,1,2
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Handlers,GeoPointFieldHandler,GeoPointFieldHandler,3,1,1
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Handlers,GeoPointFieldHandler,ValidatingAsync,15,4,2
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial.Indexing,GeoPointFieldIndexHandler,BuildIndexAsync,19,3,2
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,15,1,0
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial,ResourceManagementOptionsConfiguration,Configure,3,1,1
+OrchardCore.Spatial(net7.0),OrchardCore.Spatial,Startup,ConfigureServices,16,1,1

@@ -1,0 +1,14 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Https,OrchardCore.Https,AdminMenu,AdminMenu,3,1,1
+OrchardCore.Https,OrchardCore.Https,AdminMenu,BuildAsync,13,1,1
+OrchardCore.Https,OrchardCore.Https,Permissions,GetPermissionsAsync,0,1,0
+OrchardCore.Https,OrchardCore.Https,Permissions,GetDefaultStereotypes,0,1,0
+OrchardCore.Https,OrchardCore.Https,Startup,ConfigureAsync,12,3,3
+OrchardCore.Https,OrchardCore.Https,Startup,ConfigureServices,22,1,1
+OrchardCore.Https,OrchardCore.Https,DeploymentStartup,ConfigureServices,3,1,1
+OrchardCore.Https,OrchardCore.Https.Drivers,HttpsSettingsDisplayDriver,HttpsSettingsDisplayDriver,7,1,5
+OrchardCore.Https,OrchardCore.Https.Drivers,HttpsSettingsDisplayDriver,EditAsync,25,2,3
+OrchardCore.Https,OrchardCore.Https.Drivers,HttpsSettingsDisplayDriver,UpdateAsync,15,2,3
+OrchardCore.Https,OrchardCore.Https.Services,HttpsService,HttpsService,3,1,1
+OrchardCore.Https,OrchardCore.Https.Services,HttpsService,GetSettingsAsync,0,1,0
+OrchardCore.Https,OrchardCore.Https.Services,IHttpsService,GetSettingsAsync,0,1,0

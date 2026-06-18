@@ -1,0 +1,12 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,AutoSetupMiddleware,AutoSetupMiddleware,11,1,7
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,AutoSetupMiddleware,InvokeAsync,46,10,1
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,AutoSetupMiddleware,SetupTenantAsync,17,3,3
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,AutoSetupMiddleware,CreateTenantSettingsAsync,16,1,1
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,AutoSetupMiddleware,GetSetupContextAsync,20,1,3
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,Startup,Startup,5,1,3
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,Startup,ConfigureServices,8,2,1
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup,Startup,Configure,30,6,3
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup.Extensions,DistributedLockExtensions,TryAcquireAutoSetupLockAsync,25,4,2
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup.Options,AutoSetupOptions,Validate,22,6,1
+OrchardCore.AutoSetup(net7.0),OrchardCore.AutoSetup.Options,TenantSetupOptions,Validate,47,12,1

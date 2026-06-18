@@ -1,0 +1,2 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+OrchardCore.ResourceManagement.Core(net7.0),default,ResourceCdnHelperExtensions,0,1,0,0,1,32,4,0,0,-1,2,0,OrchardCore.ResourceManagement.ResourceManagementOptions' OrchardCore.IOrchardHelper,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.ResourceManagement.Core\Razor\ResourceCdnHelperExtensions.cs

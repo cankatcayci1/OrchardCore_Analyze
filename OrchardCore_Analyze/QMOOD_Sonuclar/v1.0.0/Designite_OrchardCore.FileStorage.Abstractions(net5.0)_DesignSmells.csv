@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Broken Modularization,OrchardCore.FileStorage.Abstractions(net5.0),OrchardCore.FileStorage,IFileStoreEntry,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.FileStorage.Abstractions\IFileStoreEntry.cs,The tool detected the smell in this class because it contains only data members without any method implementation. Following fields and properties are declared in this class: Path' Name' DirectoryPath' Length' LastModifiedUtc' IsDirectory

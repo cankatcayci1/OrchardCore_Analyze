@@ -1,0 +1,15 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Resources,OrchardCore.Resources.Liquid,LinkTag,WriteToAsync,58,16,4
+OrchardCore.Resources,OrchardCore.Resources.Liquid,MetaTag,WriteToAsync,34,10,4
+OrchardCore.Resources,OrchardCore.Resources.Liquid,ResourcesTag,WriteToAsync,23,4,4
+OrchardCore.Resources,OrchardCore.Resources.Liquid,ScriptBlock,WriteToAsync,128,28,5
+OrchardCore.Resources,OrchardCore.Resources.Liquid,ScriptTag,WriteToAsync,223,57,4
+OrchardCore.Resources,OrchardCore.Resources.Liquid,StyleBlock,WriteToAsync,126,28,5
+OrchardCore.Resources,OrchardCore.Resources.Liquid,StyleTag,WriteToAsync,195,50,4
+OrchardCore.Resources,OrchardCore.Resources,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,5,1,3
+OrchardCore.Resources,OrchardCore.Resources,ResourceManagementOptionsConfiguration,BuildManifest,415,1,0
+OrchardCore.Resources,OrchardCore.Resources,ResourceManagementOptionsConfiguration,Configure,19,3,1
+OrchardCore.Resources,OrchardCore.Resources,Startup,Startup,3,1,1
+OrchardCore.Resources,OrchardCore.Resources,Startup,ConfigureServices,16,1,1
+OrchardCore.Resources,OrchardCore.Resources.Services,ResourcesTagHelperProcessor,ResourcesTagHelperProcessor,4,1,2
+OrchardCore.Resources,OrchardCore.Resources.Services,ResourcesTagHelperProcessor,ProcessAsync,33,8,1

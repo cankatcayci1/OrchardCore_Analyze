@@ -1,0 +1,6 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Feeds.Core(net7.0),OrchardCore.Feeds.Rss,RssFeedBuilder,ProcessAsync,9,1,2
+OrchardCore.Feeds.Core(net7.0),OrchardCore.Feeds.Rss,RssFeedBuilder,AddItem,10,1,2
+OrchardCore.Feeds.Core(net7.0),OrchardCore.Feeds.Rss,RssFeedBuilder,AddProperty,10,2,3
+OrchardCore.Feeds.Core(net7.0),OrchardCore.Feeds.Rss,RssFeedBuilderProvider,Match,11,2,1
+OrchardCore.Feeds.Core(net7.0),OrchardCore.Feeds,ServiceCollectionExtensions,AddFeeds,4,1,1

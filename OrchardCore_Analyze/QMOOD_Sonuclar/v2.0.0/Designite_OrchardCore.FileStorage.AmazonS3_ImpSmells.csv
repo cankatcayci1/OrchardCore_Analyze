@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Statement,OrchardCore.FileStorage.AmazonS3,OrchardCore.FileStorage.AmazonS3,AwsFileStore,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.FileStorage.AmazonS3\AwsFileStorage.cs,CopyFileAsync,The length of the statement  "                throw new FileStoreException($"Cannot copy file '{srcPath}' because a file already exists in the new path '{dstPath}'."); " is 121.

@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Rules.Core,OrchardCore.Rules,ServiceCollectionExtensions,AddRule,4,1,1
+OrchardCore.Rules.Core,OrchardCore.Rules,ServiceCollectionExtensions,AddRuleConditionOperator,3,1,1
+OrchardCore.Rules.Core,OrchardCore.Rules,ServiceCollectionExtensions,AddRuleCondition,3,1,1

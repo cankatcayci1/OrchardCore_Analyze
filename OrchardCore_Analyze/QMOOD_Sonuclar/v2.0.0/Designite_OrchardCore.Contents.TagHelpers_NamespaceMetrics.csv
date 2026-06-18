@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Contents.TagHelpers,OrchardCore.Contents.TagHelpers,OrchardCore.Contents.Startup,OrchardCore.DisplayManagement.IDisplayHelper' OrchardCore.DisplayManagement.IShapeFactory' OrchardCore.DisplayManagement.TagHelpers.BaseShapeTagHelper' OrchardCore.ContentManagement.Metadata.IContentDefinitionManager' OrchardCore.ContentManagement.ContentItem' OrchardCore.ContentManagement.ContentItemMetadata' OrchardCore.ContentManagement.IContentManager' OrchardCore.ContentManagement.PreviewAspect

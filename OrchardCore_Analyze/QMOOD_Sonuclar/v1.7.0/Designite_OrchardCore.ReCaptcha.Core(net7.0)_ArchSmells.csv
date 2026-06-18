@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Description,Responsible classes,Participating classes
+Unstable Dependency,OrchardCore.ReCaptcha.Core(net7.0),OrchardCore.ReCaptcha.Services,The tool detected the smell in this component because this component depends on other components that are less stable than itself. This component depends on following less stable component(s): OrchardCore.ReCaptcha.ActionFilters.Detection,OrchardCore.ReCaptcha.Services.IDetectRobots,OrchardCore.ReCaptcha.Services.IDetectRobots

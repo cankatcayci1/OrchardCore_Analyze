@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Description,Responsible classes,Participating classes
+Unstable Dependency,OrchardCore.Data.YesSql.Abstractions,OrchardCore.Data.Migration,The tool detected the smell in this component because this component depends on other components that are less stable than itself. This component depends on following less stable component(s): OrchardCore.Environment.Extensions,OrchardCore.Data.Migration.FeatureTypeDiscoveryAttribute,OrchardCore.Data.Migration.FeatureTypeDiscoveryAttribute

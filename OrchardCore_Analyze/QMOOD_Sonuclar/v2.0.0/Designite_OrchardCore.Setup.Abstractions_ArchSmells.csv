@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Description,Responsible classes,Participating classes
+Unstable Dependency,OrchardCore.Setup.Abstractions,OrchardCore.Setup.Events,The tool detected the smell in this component because this component depends on other components that are less stable than itself. This component depends on following less stable component(s): OrchardCore.Setup.Services,OrchardCore.Setup.Events.SetupContext,OrchardCore.Setup.Events.SetupContext

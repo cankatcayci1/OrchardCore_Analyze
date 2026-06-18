@@ -1,0 +1,17 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Queries.Core,OrchardCore.Queries,QueryManagerExtensions,ListQueriesBySourceAsync,0,1,2
+OrchardCore.Queries.Core,OrchardCore.Queries,QueryManagerExtensions,ListQueriesAsync,0,1,2
+OrchardCore.Queries.Core,OrchardCore.Queries.Core,QueriesDocumentMigrationHelper,Migrate,48,1,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,DefaultQueryManager,6,1,4
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,DeleteQueryAsync,30,6,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,ExecuteQueryAsync,5,1,2
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,GetIdentifierAsync,0,1,0
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,GetQueryAsync,9,2,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,ListQueriesAsync,8,2,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,NewAsync,26,3,2
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,PageQueriesAsync,14,2,3
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,UpdateAsync,25,4,2
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,SaveAsync,12,3,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,LocateQueriesAsync,21,5,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,LoadAsync,4,1,1
+OrchardCore.Queries.Core,OrchardCore.Queries.Core.Services,DefaultQueryManager,UpdateBaseProperties,14,3,2

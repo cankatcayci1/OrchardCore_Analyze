@@ -1,0 +1,3 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheTheme,OrchardCore.TheTheme.Controllers,HomeController,Index,3,1,0
+TheTheme,OrchardCore.Themes.TheTheme,Startup,ConfigureServices,2,1,1

@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Search.Abstractions(net6.0),OrchardCore.Search.Abstractions.ViewModels,OrchardCore.Lucene.Startup' OrchardCore.Lucene.Controllers.SearchController,OrchardCore.DisplayManagement.Views.ShapeViewModel' OrchardCore.ContentManagement.ContentItem

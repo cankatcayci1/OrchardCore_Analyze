@@ -1,0 +1,6 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Configuration.KeyVault,OrchardCore.Configuration.KeyVault.Extensions,AzureKeyVaultConfigurationExtension,AddOrchardCoreAzureKeyVault,11,1,2
+OrchardCore.Configuration.KeyVault,OrchardCore.Configuration.KeyVault.Extensions,AzureKeyVaultConfigurationExtension,AddOrchardCoreAzureKeyVault,11,1,2
+OrchardCore.Configuration.KeyVault,OrchardCore.Configuration.KeyVault.Extensions,AzureKeyVaultConfigurationExtension,AddOrchardCoreAzureKeyVault,7,1,2
+OrchardCore.Configuration.KeyVault,OrchardCore.Configuration.KeyVault.Extensions,AzureKeyVaultConfigurationExtension,AddOrchardCoreAzureKeyVault,21,4,3
+OrchardCore.Configuration.KeyVault,OrchardCore.Configuration.KeyVault.Services,AzureKeyVaultSecretManager,GetKey,0,1,1

@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Search.Elasticsearch.Abstractions(net7.0),OrchardCore.Search.Elasticsearch,IElasticAnalyzer,CreateAnalyzer,0,1,0
+OrchardCore.Search.Elasticsearch.Abstractions(net7.0),OrchardCore.Search.Elasticsearch,IElasticQueryService,SearchAsync,0,1,2
+OrchardCore.Search.Elasticsearch.Abstractions(net7.0),OrchardCore.Search.Elasticsearch,IElasticSearchQueryService,ExecuteQueryAsync,0,1,5

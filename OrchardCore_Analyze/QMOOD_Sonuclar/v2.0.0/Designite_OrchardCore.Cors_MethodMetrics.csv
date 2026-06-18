@@ -1,0 +1,15 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Cors,OrchardCore.Cors,AdminMenu,AdminMenu,3,1,1
+OrchardCore.Cors,OrchardCore.Cors,AdminMenu,BuildAsync,15,1,1
+OrchardCore.Cors,OrchardCore.Cors,Permissions,GetPermissionsAsync,0,1,0
+OrchardCore.Cors,OrchardCore.Cors,Permissions,GetDefaultStereotypes,0,1,0
+OrchardCore.Cors,OrchardCore.Cors,Startup,Configure,3,1,3
+OrchardCore.Cors,OrchardCore.Cors,Startup,ConfigureServices,7,1,1
+OrchardCore.Cors,OrchardCore.Cors.Controllers,AdminController,AdminController,8,1,6
+OrchardCore.Cors,OrchardCore.Cors.Controllers,AdminController,Index,33,4,0
+OrchardCore.Cors,OrchardCore.Cors.Controllers,AdminController,IndexPOST,44,5,0
+OrchardCore.Cors,OrchardCore.Cors.Services,CorsOptionsConfiguration,CorsOptionsConfiguration,4,1,2
+OrchardCore.Cors,OrchardCore.Cors.Services,CorsOptionsConfiguration,Configure,59,5,1
+OrchardCore.Cors,OrchardCore.Cors.Services,CorsService,CorsService,3,1,1
+OrchardCore.Cors,OrchardCore.Cors.Services,CorsService,GetSettingsAsync,3,1,0
+OrchardCore.Cors,OrchardCore.Cors.Services,CorsService,UpdateSettingsAsync,5,1,1

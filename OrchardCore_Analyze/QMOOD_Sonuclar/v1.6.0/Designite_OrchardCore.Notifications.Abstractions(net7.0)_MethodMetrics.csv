@@ -1,0 +1,12 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,CreatingAsync,0,1,1
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,CreatedAsync,0,1,1
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,SendingAsync,0,1,2
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,SentAsync,0,1,2
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,FailedAsync,0,1,2
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,SendingAsync,0,1,1
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationEvents,SentAsync,0,1,1
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationMethodProvider,TrySendAsync,0,1,2
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationMethodProviderAccessor,GetProvidersAsync,0,1,1
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,INotificationService,SendAsync,0,1,2
+OrchardCore.Notifications.Abstractions(net7.0),OrchardCore.Notifications,NotificationContext,NotificationContext,4,1,2

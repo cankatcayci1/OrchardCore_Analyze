@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Complex Conditional,OrchardCore.ContentLocalization.Abstractions(net7.0),OrchardCore.ContentLocalization.Records,LocalizedContentItemIndexProvider,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.ContentLocalization.Abstractions\Records\LocalizedContentItemIndex.cs,Describe,The conditional expression  "!partRemoved && (part == null || String.IsNullOrEmpty(part.LocalizationSet) || part.Culture == null)"  is complex.

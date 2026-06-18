@@ -1,0 +1,2 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.ResourceManagement.Core(net7.0),default,ResourceCdnHelperExtensions,ResourceUrl,25,4,3

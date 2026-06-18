@@ -1,0 +1,3 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Search.Abstractions(net5.0),OrchardCore.Search.Abstractions.ViewModels,SearchFormViewModel,SearchFormViewModel,2,1,1
+OrchardCore.Search.Abstractions(net5.0),OrchardCore.Search.Abstractions.ViewModels,SearchResultsViewModel,SearchResultsViewModel,2,1,1

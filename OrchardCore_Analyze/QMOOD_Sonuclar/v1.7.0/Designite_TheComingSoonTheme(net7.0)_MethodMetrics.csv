@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+TheComingSoonTheme(net7.0),OrchardCore.Themes.TheComingSoonTheme,ResourceManagementOptionsConfiguration,ResourceManagementOptionsConfiguration,20,1,0
+TheComingSoonTheme(net7.0),OrchardCore.Themes.TheComingSoonTheme,ResourceManagementOptionsConfiguration,Configure,3,1,1
+TheComingSoonTheme(net7.0),OrchardCore.Themes.TheComingSoonTheme,Startup,ConfigureServices,3,1,1

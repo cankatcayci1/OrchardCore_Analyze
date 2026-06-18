@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Global State,OrchardCore.Logging.NLog(net6.0),OrchardCore.Logging,WebHostBuilderExtensions,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Logging.NLog\WebHostBuilderExtensions.cs,The tool detected the smell in this class because the class can be accessed as a `global` state.

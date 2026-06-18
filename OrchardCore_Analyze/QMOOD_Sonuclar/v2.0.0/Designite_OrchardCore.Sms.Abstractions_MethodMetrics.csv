@@ -1,0 +1,10 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,IPhoneFormatValidator,IsValid,0,1,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,ISmsProvider,SendAsync,0,1,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,ISmsProviderResolver,GetAsync,0,1,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,ISmsService,SendAsync,0,1,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,SmsProviderOptions,TryAddProvider,13,3,2
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,SmsProviderOptions,RemoveProvider,11,3,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,SmsProviderOptions,ReplaceProvider,4,1,2
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,SmsProviderTypeOptions,SmsProviderTypeOptions,7,2,1
+OrchardCore.Sms.Abstractions,OrchardCore.Sms,SmsResult,Failed,0,1,1

@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.HomeRoute,OrchardCore.HomeRoute.Routing,OrchardCore.HomeRoute.Startup,OrchardCore.Settings.ISiteService' OrchardCore.Routing.IShellRouteValuesAddressScheme
+OrchardCore.HomeRoute,OrchardCore.HomeRoute,,OrchardCore.HomeRoute.Routing.HomeRouteTransformer' OrchardCore.HomeRoute.Routing.HomeRouteValuesAddressScheme' OrchardCore.OrchardCoreConstants' OrchardCore.ConfigureOrder' OrchardCore.Modules.StartupBase' OrchardCore.Routing.IShellRouteValuesAddressScheme

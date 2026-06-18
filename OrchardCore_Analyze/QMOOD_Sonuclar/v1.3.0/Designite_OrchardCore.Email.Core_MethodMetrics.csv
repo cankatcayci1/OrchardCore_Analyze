@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,SmtpService,5,1,3
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,SendAsync,42,6,1
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,FromMailMessage,72,17,1
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,CertificateValidationCallback,17,4,4
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,SendOnlineMessage,44,9,1
+OrchardCore.Email.Core,OrchardCore.Email.Services,SmtpService,SendOfflineMessage,4,1,2

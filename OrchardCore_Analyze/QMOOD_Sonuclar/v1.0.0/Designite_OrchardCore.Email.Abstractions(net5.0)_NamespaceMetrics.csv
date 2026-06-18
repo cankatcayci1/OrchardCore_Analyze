@@ -1,0 +1,2 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Email.Abstractions(net5.0),OrchardCore.Email,OrchardCore.Email.Controllers.AdminController' OrchardCore.Email.Workflows.Activities.EmailTask' OrchardCore.Users.Workflows.Activities.RegisterUserTask' OrchardCore.Email.Services.SmtpService' OrchardCore.Users.Controllers.ControllerExtensions' OrchardCore.Tests.OrchardCore.Users.RegistrationControllerTests' OrchardCore.Tests.Modules.OrchardCore.Email.EmailTests' OrchardCore.Email.Drivers.SmtpSettingsDisplayDriver' OrchardCore.Email.Services.SmtpSettingsConfiguration,

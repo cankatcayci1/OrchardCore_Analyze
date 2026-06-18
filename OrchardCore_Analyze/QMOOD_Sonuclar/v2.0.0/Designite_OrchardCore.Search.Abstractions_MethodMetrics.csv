@@ -1,0 +1,10 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Search.Abstractions,OrchardCore.Search.Abstractions,ISearchHandler,SearchedAsync,0,1,1
+OrchardCore.Search.Abstractions,OrchardCore.Search.Abstractions,ISearchService,SearchAsync,0,1,4
+OrchardCore.Search.Abstractions,OrchardCore.Search.Abstractions,SearchPermissionParameters,SearchPermissionParameters,8,2,2
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchFormViewModel,SearchFormViewModel,2,1,0
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchFormViewModel,SearchFormViewModel,2,1,1
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchIndexViewModel,SearchIndexViewModel,2,1,0
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchIndexViewModel,SearchIndexViewModel,2,1,1
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchResultsViewModel,SearchResultsViewModel,2,1,0
+OrchardCore.Search.Abstractions,OrchardCore.Search.ViewModels,SearchResultsViewModel,SearchResultsViewModel,2,1,1

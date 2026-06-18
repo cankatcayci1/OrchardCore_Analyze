@@ -1,0 +1,4 @@
+Project,Namespace,Ca types,Ce types
+TheTheme,OrchardCore.TheTheme.Controllers,,
+TheTheme,TheTheme,,
+TheTheme,OrchardCore.Themes.TheTheme,,OrchardCore.ResourceManagement.ResourceManagementOptions' OrchardCore.ResourceManagement.ResourceManifest' OrchardCore.Modules.StartupBase

@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+TheTheme,OrchardCore.TheTheme.Controllers,,
+TheTheme,OrchardCore.Themes.TheTheme,,OrchardCore.Modules.StartupBase

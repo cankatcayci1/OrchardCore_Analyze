@@ -1,0 +1,7 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Diagnostics,OrchardCore.Diagnostics.Controllers,DiagnosticsController,Error,5,1,1
+OrchardCore.Diagnostics,OrchardCore.Diagnostics,DiagnosticsStartupFilter,DiagnosticsStartupFilter,3,1,1
+OrchardCore.Diagnostics,OrchardCore.Diagnostics,DiagnosticsStartupFilter,Configure,26,1,1
+OrchardCore.Diagnostics,OrchardCore.Diagnostics,Startup,ConfigureServices,3,1,1
+OrchardCore.Diagnostics,OrchardCore.Diagnostics,Startup,Configure,8,1,3
+OrchardCore.Diagnostics,OrchardCore.Diagnostics.ViewModels,HttpErrorShapeViewModel,HttpErrorShapeViewModel,14,2,1

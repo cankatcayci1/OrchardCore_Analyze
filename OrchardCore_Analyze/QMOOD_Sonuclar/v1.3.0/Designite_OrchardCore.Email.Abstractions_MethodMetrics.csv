@@ -1,0 +1,4 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Email.Abstractions,OrchardCore.Email,ISmtpService,SendAsync,0,1,1
+OrchardCore.Email.Abstractions,OrchardCore.Email,SmtpResult,Failed,0,1,1
+OrchardCore.Email.Abstractions,OrchardCore.Email,SmtpSettings,Validate,20,5,1

@@ -1,0 +1,12 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,ListQueriesAsync,0,1,0
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,SaveQueryAsync,0,1,2
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,DeleteQueryAsync,0,1,1
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,LoadQueryAsync,0,1,1
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,GetQueryAsync,0,1,1
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,ExecuteQueryAsync,0,1,2
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQueryManager,GetIdentifierAsync,0,1,0
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQuerySource,Create,0,1,0
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,IQuerySource,ExecuteQueryAsync,0,1,2
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,Query,Query,3,1,1
+OrchardCore.Queries.Abstractions(net7.0),OrchardCore.Queries,Query,ResultsOfType,0,1,0

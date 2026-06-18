@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Rebellious Hierarchy,OrchardCore.MetaWeblog.Abstractions(net5.0),OrchardCore.MetaWeblog,MetaWeblogDriver,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.MetaWeblog.Abstractions\MetaWeblogDriver.cs,The tool detected the smell in this class because method(s) of this class reject the methods provided by its supertypes. The method(s) that reject the suptertype's method are: BuildPost' EditPost' SetCapabilities

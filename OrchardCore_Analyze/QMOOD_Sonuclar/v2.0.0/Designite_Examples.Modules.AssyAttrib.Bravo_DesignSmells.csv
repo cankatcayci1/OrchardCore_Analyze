@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Unnecessary Abstraction,Examples.Modules.AssyAttrib.Bravo,Examples.Modules.AssyAttrib.Bravo,Root,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\test\OrchardCore.Tests.Modules\Examples.Modules.AssyAttrib.Bravo\Root.cs,The tool detected the smell in this class because the class contains only a few data members without any method implementation' that indicates that the abstraction might not be required. Following fields and properties are declared in this class: 

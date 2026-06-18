@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Configuration.KeyVault(net6.0),OrchardCore.Configuration.KeyVault.Extensions,,OrchardCore.Configuration.KeyVault.Services.AzureKeyVaultSecretManager
+OrchardCore.Configuration.KeyVault(net6.0),OrchardCore.Configuration.KeyVault.Services,OrchardCore.Configuration.KeyVault.Extensions.AzureKeyVaultWebHostBuilderExtension,

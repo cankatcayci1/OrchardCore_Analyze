@@ -1,0 +1,4 @@
+Project,Namespace,Class,NOF,NOM,NOP,NOPF,NOPM,LOC,WMC,NC,DIT,LCOM,Fan-Out,Fan-In,Fan-Out types,Fan-In types,File
+TheTheme,OrchardCore.TheTheme.Controllers,HomeController,0,1,0,0,1,7,1,0,0,-1,0,0,,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Themes\TheTheme\Controllers\HomeController.cs
+TheTheme,TheTheme,Placeholder,0,0,0,0,0,3,0,0,0,-1,0,0,,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Themes\TheTheme\PlaceHolder.cs
+TheTheme,OrchardCore.Themes.TheTheme,Startup,0,1,0,0,1,6,1,0,1,-1,1,0,OrchardCore.Modules.StartupBase,,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Themes\TheTheme\Startup.cs

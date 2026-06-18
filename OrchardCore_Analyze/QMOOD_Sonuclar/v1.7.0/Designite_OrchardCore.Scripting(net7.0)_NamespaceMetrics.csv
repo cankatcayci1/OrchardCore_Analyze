@@ -1,0 +1,3 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.Scripting(net7.0),OrchardCore.Scripting.Providers,OrchardCore.Scripting.Startup,OrchardCore.Scripting.GlobalMethod' OrchardCore.Scripting.IGlobalMethodProvider
+OrchardCore.Scripting(net7.0),OrchardCore.Scripting,,OrchardCore.Scripting.Providers.LogProvider' OrchardCore.Modules.StartupBase

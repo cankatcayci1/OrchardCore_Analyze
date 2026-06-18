@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Hard-wired Dependency,OrchardCore.AdminMenu.Abstractions(net7.0),OrchardCore.AdminMenu.Models,AdminMenu,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.AdminMenu.Abstractions\Models\AdminMenu.cs,The tool detected the smell in this class because the class creates objects of concrete classes and uses them. Following concrete classes are instantiated and used: OrchardCore.AdminMenu.Models.AdminNode

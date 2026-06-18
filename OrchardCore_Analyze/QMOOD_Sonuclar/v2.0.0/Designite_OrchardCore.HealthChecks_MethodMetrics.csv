@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.HealthChecks,OrchardCore.HealthChecks.Services,DefaultHealthChecksResponseWriter,WriteResponseAsync,15,1,2
+OrchardCore.HealthChecks,OrchardCore.HealthChecks,Startup,Startup,3,1,1
+OrchardCore.HealthChecks,OrchardCore.HealthChecks,Startup,ConfigureServices,5,1,1
+OrchardCore.HealthChecks,OrchardCore.HealthChecks,Startup,Configure,22,2,3

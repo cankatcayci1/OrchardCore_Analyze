@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Description
+Unutilized Abstraction,OrchardCore.Feeds,OrchardCore.Feeds.Controllers,FeedController,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.Feeds\Controllers\FeedController.cs,The tool detected the smell in this class because this class is potentially unused.   (Please ignore the smell if the reported class is auto-generated and/or used to serve a specific known purpose.)

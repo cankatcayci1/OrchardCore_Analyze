@@ -1,0 +1,5 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.DataProtection.Azure(net6.0),OrchardCore.DataProtection.Azure,Startup,Startup,6,1,4
+OrchardCore.DataProtection.Azure(net6.0),OrchardCore.DataProtection.Azure,Startup,ConfigureServices,11,2,1
+OrchardCore.DataProtection.Azure(net6.0),OrchardCore.DataProtection.Azure,Startup,GetBlobContainerName,37,2,1
+OrchardCore.DataProtection.Azure(net6.0),OrchardCore.DataProtection.Azure,Startup,GetBlobName,27,2,0

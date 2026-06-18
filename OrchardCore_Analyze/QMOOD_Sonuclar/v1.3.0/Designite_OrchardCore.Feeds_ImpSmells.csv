@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Long Parameter List,OrchardCore.Feeds,OrchardCore.Feeds.Controllers,FeedController,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore.Modules\OrchardCore.Feeds\Controllers\FeedController.cs,FeedController,The method has 5 parameters. Parameters: feedQueryProviders' feedFormatProviders' feedItemBuilder' serviceProvider' updateModelAccessor

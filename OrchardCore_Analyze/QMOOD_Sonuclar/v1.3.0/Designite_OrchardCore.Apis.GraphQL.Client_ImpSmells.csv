@@ -1,0 +1,2 @@
+Smell,Project,Namespace,Class,File,Method,Description
+Complex Method,OrchardCore.Apis.GraphQL.Client,OrchardCore.Apis.GraphQL.Client,ContentTypeQueryResourceBuilder,C:\Cankat\Yüksek Lisans\Dersler I.Sınıf 1. Dönem\Yazılım Mimarisi ve Tasarım Yöntemleri\Project\OrchardCore\src\OrchardCore\OrchardCore.Apis.GraphQL.Client\ContentTypeQueryResourceBuilder.cs,Build,Cyclomatic complexity of the method is 12

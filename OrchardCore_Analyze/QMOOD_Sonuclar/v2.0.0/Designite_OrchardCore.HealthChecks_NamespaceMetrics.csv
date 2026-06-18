@@ -1,0 +1,4 @@
+Project,Namespace,Ca types,Ce types
+OrchardCore.HealthChecks,OrchardCore.HealthChecks.Models,OrchardCore.HealthChecks.Services.DefaultHealthChecksResponseWriter,
+OrchardCore.HealthChecks,OrchardCore.HealthChecks.Services,OrchardCore.HealthChecks.Startup,OrchardCore.HealthChecks.Models.HealthCheckEntry' OrchardCore.HealthChecks.Models.HealthCheckResponse
+OrchardCore.HealthChecks,OrchardCore.HealthChecks,,OrchardCore.Modules.StartupBase' OrchardCore.Environment.Shell.Configuration.IShellConfiguration' OrchardCore.HealthChecks.Services.DefaultHealthChecksResponseWriter' OrchardCore.HealthChecks.Services.IHealthChecksResponseWriter

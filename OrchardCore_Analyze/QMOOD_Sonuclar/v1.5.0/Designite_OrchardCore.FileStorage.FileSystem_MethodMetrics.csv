@@ -1,0 +1,15 @@
+Project,Namespace,Class,Method,LOC,CC,PC
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,FileSystemStore,3,1,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetFileInfoAsync,16,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetDirectoryInfoAsync,16,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetDirectoryContentAsync,38,2,2
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,TryCreateDirectoryAsync,24,3,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,TryDeleteFileAsync,16,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,TryDeleteDirectoryAsync,16,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,MoveFileAsync,25,3,2
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,CopyFileAsync,25,3,2
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetFileStreamAsync,20,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetFileStreamAsync,20,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,CreateFileFromStreamAsync,31,3,3
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStore,GetPhysicalPath,22,2,1
+OrchardCore.FileStorage.FileSystem,OrchardCore.FileStorage.FileSystem,FileSystemStoreEntry,FileSystemStoreEntry,4,1,2
